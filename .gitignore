@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# build output (regenerate with `npm run build`)
+dist/
+
+# logs
+*.log
+npm-debug.log*
+package-lock.json
+
+# editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# incremental build info
+*.tsbuildinfo

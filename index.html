@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Spirograph Studio</title>
+</head>
+
+<body>
+    <div style="display: flex; gap: 24px; font-family: system-ui, sans-serif;">
+        <div style="width: 260px; display: flex; flex-direction: column; gap: 12px;">
+            <label>Ring (R): <input id="ctrl-R" type="range" min="30" max="150" value="105" /></label>
+            <label>Gear (r): <input id="ctrl-r" type="range" min="5" max="100" value="30" /></label>
+            <label>Pen (d): <input id="ctrl-d" type="range" min="1" max="100" value="24" /></label>
+            <label>Color: <input id="ctrl-color" type="color" value="#e11d48" /></label>
+            <label><input id="ctrl-epi" type="checkbox" /> Epitrochoid (Outer)</label>
+
+            <button id="btn-add-layer">+ Add New Layer</button>
+            <button id="btn-animate">Replay Animation</button>
+            <button id="btn-download">Download .SVG</button>
+        </div>
+
+        <div id="stage" style="min-width: 300px; min-height: 300px; border: 1px solid #e2e8f0; flex-grow: 3; max-width: 80vw; max-height: 95vh"></div>
+    </div>
+
+    <script type="module" src="dist/main.js"></script>
+</body>
+
+</html>

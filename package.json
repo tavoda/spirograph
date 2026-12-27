@@ -1,0 +1,19 @@
+{
+  "name": "spirograph",
+  "version": "1.0.0",
+  "author": "Pavel Tavoda",
+  "license": "Apache-2.0",
+  "description": "Spirograph drawing created using QWEN3.8",
+
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "serve": "python3 -m http.server 8000 --bind 127.0.0.1",
+    "start": "npm run build && npm run serve"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}
